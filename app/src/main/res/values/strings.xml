@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تقويم هلال</string>
+    <string name="app_tagline">التقويم الهجري والميلادي</string>
+
+    <!-- Navigation -->
+    <string name="nav_calendar">التقويم</string>
+    <string name="nav_converter">المحول</string>
+    <string name="nav_events">المناسبات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Calendar Screen -->
+    <string name="today_label">اليوم</string>
+    <string name="jump_to_today">العودة لليوم</string>
+    <string name="hijri_era_suffix">هـ</string>
+    <string name="gregorian_era_suffix">م</string>
+    <string name="sacred_month_badge">من الأشهر الحرم</string>
+    <string name="white_day_badge">من الأيام البيض</string>
+    <string name="friday_badge">يوم الجمعة المبارك</string>
+    <string name="sunnah_fast_monday">يُستحب صيام الإثنين</string>
+    <string name="sunnah_fast_thursday">يُستحب صيام الخميس</string>
+    <string name="sunnah_fast_white_days">يُستحب صيام الأيام البيض (١٣، ١٤، ١٥)</string>
+    <string name="previous_month_cd">الشهر السابق</string>
+    <string name="next_month_cd">الشهر التالي</string>
+    <string name="select_month_year_cd">اختيار الشهر والسنة</string>
+    <string name="hero_banner_cd">زخرفة إسلامية لخلفية التاريخ اليومي</string>
+    <string name="occasions_banner_cd">فانوس مضيء للمناسبات الإسلامية</string>
+    <string name="moon_phase_cd">طور القمر الحالي</string>
+    <string name="illumination_label">الإضاءة</string>
+    <string name="lunar_day_label">عمر القمر</string>
+    <string name="day_unit_singular">يوم</string>
+    <string name="days_unit">أيام</string>
+    <string name="days_unit_accusative">يوماً</string>
+    <string name="selected_day_details">تفاصيل اليوم المحدد</string>
+    <string name="hijri_date_label">التاريخ الهجري</string>
+    <string name="gregorian_date_label">التاريخ الميلادي</string>
+    <string name="copy_date">نسخ</string>
+    <string name="share_date">مشاركة</string>
+    <string name="date_copied_snackbar">تم نسخ التاريخ إلى الحافظة</string>
+    <string name="share_date_chooser">مشاركة التاريخ</string>
+    <string name="legend_today">اليوم</string>
+    <string name="legend_white_days">أيام البيض</string>
+    <string name="legend_occasion">مناسبة</string>
+    <string name="legend_friday">الجمعة</string>
+    <string name="sighting_adjusted_prefix">تعديل الهلال:</string>
+    <string name="month_picker_title">اختر الشهر والسنة الهجرية</string>
+    <string name="confirm_action">عرض</string>
+    <string name="cancel_action">إلغاء</string>
+    <string name="no_occasions_today">لا توجد مناسبات رسمية في هذا اليوم</string>
+    <string name="days_in_month_suffix">يوماً</string>
+    <string name="year_label">السنة</string>
+    <string name="month_label">الشهر</string>
+    <string name="day_label">اليوم</string>
+    <string name="tomorrow_label">غداً</string>
+    <string name="yesterday_label">أمس</string>
+    <string name="in_days_two">بعد يومين</string>
+    <string name="ago_days_two">منذ يومين</string>
+    <string name="in_days_few">بعد %1$s أيام</string>
+    <string name="in_days_many">بعد %1$s يوماً</string>
+    <string name="ago_days_few">منذ %1$s أيام</string>
+    <string name="ago_days_many">منذ %1$s يوماً</string>
+
+    <!-- Converter Screen -->
+    <string name="converter_title">محول التاريخ</string>
+    <string name="converter_subtitle">تحويل فوري ودقيق بين التقويم الهجري والميلادي</string>
+    <string name="hijri_to_gregorian">هجري إلى ميلادي</string>
+    <string name="gregorian_to_hijri">ميلادي إلى هجري</string>
+    <string name="swap_direction_cd">عكس اتجاه التحويل</string>
+    <string name="source_date_hijri">أدخل التاريخ الهجري</string>
+    <string name="source_date_gregorian">أدخل التاريخ الميلادي</string>
+    <string name="result_label">نتيجة التحويل</string>
+    <string name="use_today_date">تاريخ اليوم</string>
+    <string name="open_in_calendar">عرض في التقويم</string>
+    <string name="day_of_week_label">اليوم</string>
+    <string name="time_span_title">حساب المدة / العمر</string>
+    <string name="time_span_subtitle">الفرق الدقيق بين التاريخ المختار واليوم</string>
+    <string name="hijri_age_label">بالهجري</string>
+    <string name="gregorian_age_label">بالميلادي</string>
+    <string name="total_days_label">إجمالي الأيام</string>
+    <string name="years_short">سنة</string>
+    <string name="months_short">شهر</string>
+    <string name="days_short">يوم</string>
+    <string name="same_as_today">يطابق تاريخ اليوم</string>
+    <string name="future_date_note">تاريخ مستقبلي — متبقي:</string>
+    <string name="past_date_note">تاريخ سابق — مضى:</string>
+    <string name="decrease_cd">إنقاص</string>
+    <string name="increase_cd">زيادة</string>
+
+    <!-- Events Screen -->
+    <string name="events_title">المناسبات الإسلامية</string>
+    <string name="next_occasion_label">المناسبة القادمة</string>
+    <string name="remaining_prefix">متبقي</string>
+    <string name="passed_label">مضت</string>
+    <string name="today_occasion_badge">اليوم</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_eid">أعياد</string>
+    <string name="filter_ramadan">رمضان</string>
+    <string name="filter_sacred">الأشهر الحرم</string>
+    <string name="filter_general">مناسبات</string>
+    <string name="hijri_months_guide_title">دليل الأشهر الهجرية</string>
+    <string name="hijri_months_guide_subtitle">الأشهر الاثنا عشر وعدد أيامها في السنة المختارة</string>
+    <string name="sacred_tag">حرام</string>
+    <string name="previous_year_cd">السنة السابقة</string>
+    <string name="next_year_cd">السنة التالية</string>
+    <string name="expand_details_cd">عرض التفاصيل</string>
+    <string name="collapse_details_cd">إخفاء التفاصيل</string>
+    <string name="no_filtered_events">لا توجد مناسبات ضمن هذا التصنيف</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">تخصيص التقويم وحساب رؤية الهلال</string>
+    <string name="setting_sighting_title">تعديل رؤية الهلال</string>
+    <string name="setting_sighting_desc">تقديم أو تأخير التاريخ الهجري حسب الرؤية الشرعية في بلدك</string>
+    <string name="setting_sighting_preview">اليوم بعد التعديل:</string>
+    <string name="setting_method_title">طريقة الحساب الهجري</string>
+    <string name="setting_method_desc">اختر التقويم المعتمد لحساب بدايات الأشهر القمرية</string>
+    <string name="method_umm_alqura">تقويم أم القرى</string>
+    <string name="method_umm_alqura_desc">التقويم الرسمي المعتمد في المملكة العربية السعودية</string>
+    <string name="method_civil">الحساب المدني (الجدولي)</string>
+    <string name="method_civil_desc">تقويم حسابي قياسي ثابت (بداية الجمعة)</string>
+    <string name="method_astronomical">الحساب الفلكي (الديني)</string>
+    <string name="method_astronomical_desc">حساب مبني على الدورة الفلكية للهلال</string>
+    <string name="method_tabular">الجدولي (بداية الخميس)</string>
+    <string name="method_tabular_desc">تقويم حسابي فلكي تقليدي (بداية الخميس)</string>
+    <string name="setting_display_section">خيارات العرض</string>
+    <string name="setting_numerals_title">شكل الأرقام</string>
+    <string name="numerals_arabic">عربية (١٢٣)</string>
+    <string name="numerals_western">إنجليزية (123)</string>
+    <string name="setting_gregorian_names_title">أسماء الأشهر الميلادية</string>
+    <string name="gregorian_standard">يناير، فبراير، مارس</string>
+    <string name="gregorian_levant">كانون الثاني، شباط، آذار</string>
+    <string name="setting_week_start_title">بداية الأسبوع</string>
+    <string name="week_saturday">السبت</string>
+    <string name="week_sunday">الأحد</string>
+    <string name="week_monday">الإثنين</string>
+    <string name="setting_show_gregorian">إظهار التاريخ الميلادي</string>
+    <string name="setting_show_gregorian_desc">عرض اليوم الميلادي أسفل كل يوم هجري في الشبكة</string>
+    <string name="setting_show_white_days">تمييز الأيام البيض</string>
+    <string name="setting_show_white_days_desc">إبراز أيام ١٣ و١٤ و١٥ من كل شهر هجري</string>
+    <string name="setting_theme_title">مظهر التطبيق</string>
+    <string name="theme_system">تلقائي</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="setting_reset">استعادة الإعدادات الافتراضية</string>
+    <string name="about_card_title">عن تقويم هلال</string>
+    <string name="about_card_desc">يعتمد التطبيق على مكتبة ICU المدمجة في أندرويد لحساب تقويم أم القرى والأشهر القمرية بدقة عالية ودون الحاجة للاتصال بالإنترنت. قد يختلف دخول الشهر بيوم واحد وفق الرؤية الشرعية المحلية للهلال.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "تقويم هلال",
+  "description": "تطبيق تقويم هجري وميلادي متكامل يعرض التاريخ اليومي وفق تقويم أم القرى، وأطوار القمر، ومحول التاريخ، والمناسبات الإسلامية، وتعديل رؤية الهلال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
